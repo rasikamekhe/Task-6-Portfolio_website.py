@@ -1,0 +1,282 @@
+/* -------------------------------------
+   BASE STYLES
+-------------------------------------- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+header {
+  background: #1e293b;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav .logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f8fafc;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+  text-align: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.btn {
+  background: #38bdf8;
+  color: #0f172a;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #7dd3fc;
+}
+
+section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.skills-grid,
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.skill-card,
+.project-card {
+  background: #1e293b;
+  padding: 1.5rem;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover,
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  max-width: 500px;
+  margin: auto;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 5px;
+  border: none;
+  background: #334155;
+  color: #f8fafc;
+}
+
+footer {
+  background: #1e293b;
+  padding: 1rem;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.error-page {
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.error-page h1 {
+  font-size: 5rem;
+  color: #38bdf8;
+}
+
+/* -------------------------------------
+   EXPERTISE SECTION
+-------------------------------------- */
+#expertise {
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 80px 0;
+  text-align: center;
+}
+
+#expertise h2 {
+  font-size: 2.5rem;
+  color: #38bdf8;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.expertise-content {
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.8;
+  color: #cbd5e1;
+  font-size: 1.05rem;
+}
+
+.expertise-content strong {
+  color: #f8fafc;
+}
+
+.expertise-list {
+  list-style-type: disc;
+  text-align: left;
+  margin: 2rem auto;
+  width: fit-content;
+  padding-left: 2rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.expertise-list li {
+  margin-bottom: 0.7rem;
+}
+
+/* -------------------------------------
+   TECH STACK SECTION
+-------------------------------------- */
+#techstack {
+  background-color: #020617;
+  color: #f8fafc;
+  padding: 80px 0;
+  text-align: center;
+}
+
+#techstack h2 {
+  font-size: 2.5rem;
+  color: #38bdf8;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Tech stack grid */
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Each tech card */
+.tech-card {
+  background: #1e293b;
+  border-radius: 15px;
+  padding: 25px 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.1);
+}
+
+.tech-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.4);
+}
+
+.tech-card img {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 10px;
+}
+
+.tech-card h3 {
+  color: #f1f5f9;
+  font-size: 1rem;
+  margin-top: 8px;
+}
+
+/* -------------------------------------
+   RESPONSIVE FIXES
+-------------------------------------- */
+@media (max-width: 768px) {
+  #expertise h2,
+  #techstack h2 {
+    font-size: 2rem;
+  }
+
+  .expertise-content {
+    font-size: 0.95rem;
+    padding: 0 1rem;
+  }
+
+  .tech-grid {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  }
+}
+
+/* Flash message styling */
+.flash-messages {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.flash {
+  background-color: #16a34a; /* green success color */
+  color: #f8fafc;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  display: inline-block;
+  animation: fadeOut 4s ease forwards;
+}
+
+/* Fades out after a few seconds */
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+
+

@@ -1,0 +1,145 @@
+{% extends "base.html" %}
+{% block content %}
+
+
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Hello, I'm <span>Rasika Mekhe</span></h1>
+    <p> A Python Developer passionate about problem-solving and crafting intelligent, data-driven applications using Flask, AI, and modern web technologies.
+    </p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </div>
+</section>
+
+<!-- Expertise Section -->
+<section id="expertise" class="about">
+  <h2>Expertise</h2>
+  <div class="expertise-content">
+    <p>
+      I specialize in <strong>Python Development</strong> — crafting efficient backend systems, intelligent automation tools, and AI-powered applications.
+      My expertise extends to <strong>Data Science</strong>, <strong>Machine Learning</strong>, and <strong>Web Development</strong> using Flask.
+      I design and deploy solutions that merge logic with creativity to solve real-world problems.
+    </p>
+
+    <p><strong>I have hands-on experience in:</strong></p>
+    <ul class="expertise-list">
+      <li>Developing RESTful APIs with Flask & FastAPI</li>
+      <li>Machine Learning model training and deployment (TensorFlow, Scikit-learn)</li>
+      <li>Data preprocessing, visualization, and analytics with Pandas, NumPy, Matplotlib</li>
+      <li>Natural Language Processing using NLTK, SpaCy, and Transformers</li>
+      <li>Computer Vision with OpenCV and deep learning-based detection models</li>
+      <li>Building and integrating AI prototypes and automation pipelines</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Tech Stack Section -->
+<section id="skills" class="skills">
+  <h2>Tech Stack</h2>
+  <div class="skills-grid">
+    <!-- Python Core -->
+    <div class="skill-card">Python</div>
+    <div class="skill-card">Flask</div>
+    <div class="skill-card">FastAPI</div>
+    <div class="skill-card">SQLAlchemy</div>
+
+    <!-- Data Science -->
+    <div class="skill-card">Pandas</div>
+    <div class="skill-card">NumPy</div>
+    <div class="skill-card">Matplotlib</div>
+    <div class="skill-card">Seaborn</div>
+
+    <!-- Machine Learning -->
+    <div class="skill-card">Scikit-learn</div>
+    <div class="skill-card">TensorFlow</div>
+
+    <!-- Tools & Others -->
+    <div class="skill-card">Jupyter Notebook</div>
+    <div class="skill-card">Git</div>
+    <div class="skill-card">VS Code</div>
+    <div class="skill-card">APIs & REST</div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+  <div class="project-grid">
+
+    <div class="project-card">
+      <h3>🎵 Symphony</h3>
+      <p>
+        SYMPHONY is an AI-powered music recommendation system that suggests songs based on image or text inputs.
+        It analyzes mood, emotion, and ambiance using Machine Learning and Computer Vision to generate personalized playlists.
+        Includes voice assistant and gamified elements for immersive music discovery.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>🏥 Hospital Management System</h3>
+      <p>
+        A SQL-based hospital management system for maintaining patient records, doctor schedules, and billing.
+        Implements relational schema and query optimization for efficient data retrieval and management.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>🎮 StackStorm (CodeQuest)</h3>
+      <p>
+        An AI-powered gamified learning platform that simplifies DSA, OS, CN, DBMS, and System Design.
+        Features adaptive AI difficulty adjustment, logic explanation training, and interactive coding games for students.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>🧠 3D Object Detection with AI</h3>
+      <p>
+        A computer vision project using AI models for real-time 3D object detection and voice-controlled interaction.
+        Combines speech recognition and detection pipelines for assistive and interactive applications.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>💬 Scheme Saarthi</h3>
+      <p>
+        A chatbot that helps users find relevant government schemes based on their needs.
+        Built with NLP, intent detection, and knowledge graph-based responses for accurate assistance.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+
+  <!-- ✅ Flash message block (add this part) -->
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <div class="flash-messages">
+        {% for message in messages %}
+          <div class="flash">{{ message }}</div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+  <!-- ✅ End flash message block -->
+
+  <form action="/contact" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+{% endblock %}
+
+
+
+
+
